@@ -1,45 +1,51 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Happy birthday</title>
-    <link rel="stylesheet" href="public/main.css" />
-    <script src="https://kit.fontawesome.com/ce47462f86.js" crossorigin="anonymous"></script>
-  </head>
-  <body>
-    <h1>Happy Birthday</h1>
-    <span>Kéo xuống :bb</span>
-    <button id="music">
-      Music
-      <i id="icon-music" class="fa-solid fa-play"></i>
-    </button>
-    <canvas id="birthday"></canvas>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bầu trời của Hà xinhh ✨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky">
+    <!-- Không gian sao quay -->
+    <div class="stars-wrapper">
+      <div class="stars-layer"></div>
+      <div class="stars-layer stars-layer-2"></div>
+      <!-- Các sao đặc biệt & sao nhỏ & sao băng sẽ được thêm bằng JS vào đây -->
+    </div>
 
-    <!-- messenge -->
+    <!-- Nội dung chữ phía trước -->
     <div class="content">
-      <div class="card">
-        <div class="imgBox">
-          <div class="bark"></div>
-          <img src="https://image.ibb.co/fYzTrb/lastofus.jpg" />
-        </div>
-        <div class="details">
-          <h4 class="color1">You're not a Fossil! (YET)</h4>
-          <h4 class="color2 margin">-- HAPPY BIRTHDAY --</h4>
-          <p>Diuuuu thân mến,</p>
-          <p>Hãy xem...</p>
-          <p>Tuy tôi mới gặp bạn nhưng</p>
-          <p>Bạn có nhan sắc 10 điểm không có nhưng !!</p>
-          <p>Thực tế tôi thấy bạn dễ thương lắm đó 😜</p>
-          <p>Thích, nhưng bằng cách nào đó bạn vẫn còn</p>
-          <p>Trở thành người tốt nhất khi tuổi mới nhé!</p>
-          <p>Tôi biết bạn sẽ làm tốt điều đó 😎</p>
-          <p class="text-right">Chúc mừng sinh nhật cô gái!</p>
-          <p class="text-right">♥ Bảo</p>
-        </div>
+      <h1>Bầu trời của Hà xinhh ✨</h1>
+      <p class="subtitle">
+        Mỗi vì sao là một điều t muốn nói với <span id="crush-name">m đó hehe</span> 💫
+      </p>
+
+      <div class="controls">
+        <button id="random-star-btn">Chọn ngẫu nhiên một vì sao ⭐</button>
+        <button id="toggle-music-btn">Bật nhạc 🎵</button>
+        <audio id="bg-music" loop>
+          <!-- Đổi src này thành file nhạc của bạn (cùng folder) -->
+          <!-- Ví dụ: src="happy-birthday.mp3" -->
+          <source src="happybirthday.mp3" type="audio/mpeg" />
+        </audio>
       </div>
     </div>
 
-    <script src="public/main.js"></script>
-  </body>
+    <!-- Hộp hiện lời nhắn khi click sao -->
+    <div class="message-panel hidden" id="message-panel">
+      <div class="message-content">
+        <button class="close-btn" id="close-message">×</button>
+        <h2>Vì sao dành cho Hà xinhh 🌸</h2>
+        <p id="message-text"></p>
+      </div>
+    </div>
+
+    <div class="hint">
+      👉 Hãy chạm vào những vì sao sáng hơn một chút trên bầu trời nhé…
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
 </html>
