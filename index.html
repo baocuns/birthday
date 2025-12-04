@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bầu trời của Hà xinhh ✨</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="sky">
+    <!-- Không gian sao quay -->
+    <div class="stars-wrapper">
+      <div class="stars-layer"></div>
+      <div class="stars-layer stars-layer-2"></div>
+      <!-- Các sao đặc biệt & sao nhỏ & sao băng sẽ được thêm bằng JS vào đây -->
+    </div>
+
+    <!-- Nội dung chữ phía trước -->
+    <div class="content">
+      <h1>Bầu trời của Hà xinhh ✨</h1>
+      <p class="subtitle">
+        Mỗi vì sao là một điều t muốn nói với <span id="crush-name">m đó hehe</span> 💫
+      </p>
+
+      <div class="controls">
+        <button id="random-star-btn">Chọn ngẫu nhiên một vì sao ⭐</button>
+        <button id="toggle-music-btn">Bật nhạc 🎵</button>
+        <audio id="bg-music" loop>
+          <!-- Đổi src này thành file nhạc của bạn (cùng folder) -->
+          <!-- Ví dụ: src="happy-birthday.mp3" -->
+          <source src="happybirthday.mp3" type="audio/mpeg" />
+        </audio>
+      </div>
+    </div>
+
+    <!-- Hộp hiện lời nhắn khi click sao -->
+    <div class="message-panel hidden" id="message-panel">
+      <div class="message-content">
+        <button class="close-btn" id="close-message">×</button>
+        <h2>Vì sao dành cho Hà xinhh 🌸</h2>
+        <p id="message-text"></p>
+      </div>
+    </div>
+
+    <div class="hint">
+      👉 Hãy chạm vào những vì sao sáng hơn một chút trên bầu trời nhé…
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
